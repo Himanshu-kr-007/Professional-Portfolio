@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* index.css or App.css */
+.hover-scale-110:hover {
+  transform: scale(1.1);
+}
+
+/* FooterAnimation.css */
+.footer-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  /* background-color: #f3f4f6; Light gray background */
+  /* position: fixed; */
+  /* bottom: 0; */
+  width: 100%;
+}
+
+.wave {
+  font-size: 2rem; /* Adjust size of the waving hand */
+  animation: wave-animation 2s infinite;
+  display: inline-block;
+  transform-origin: 70% 70%; /* Adjust the origin for the wave */
+}
+
+@keyframes wave-animation {
+  0% {
+    transform: rotate(0deg);
+  }
+  10% {
+    transform: rotate(14deg);
+  }
+  20% {
+    transform: rotate(-8deg);
+  }
+  30% {
+    transform: rotate(14deg);
+  }
+  40% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(10deg);
+  }
+  60% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
